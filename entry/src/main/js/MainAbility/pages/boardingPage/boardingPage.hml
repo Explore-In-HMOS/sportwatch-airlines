@@ -1,0 +1,54 @@
+<div class="container">
+    <text class="header">{{ $t('strings.headerBoardingPass') }}</text>
+
+    <swiper if="{{ hasTicket }}"
+            class="swiper-container"
+            index="{{ currentIndex }}"
+            onchange="onPageChange"
+            loop="false">
+
+        <div class="swiper-page">
+            <div class="flight-info">
+                <text class="flight-number">{{ flightNumber }}</text>
+                <div class="route">
+                    <text class="route-text">{{ origin }}</text>
+                    <text class="arrow">{{ $t('strings.arrowRight2') }}</text>
+                    <text class="route-text">{{ destination }}</text>
+                </div>
+            </div>
+
+            <div class="details">
+                <div class="detail-row">
+                    <text class="label">{{ $t('strings.seat') }}</text>
+                    <text class="value">{{ seat }}</text>
+                </div>
+
+                <div class="detail-row">
+                    <text class="label">{{ $t('strings.gate') }}</text>
+                    <text class="value">{{ gate }}</text>
+                </div>
+
+                <div class="detail-row">
+                    <text class="label">{{ $t('strings.boarding') }}</text>
+                    <text class="value boarding-time">{{ boardingTime }}</text>
+                </div>
+            </div>
+        </div>
+
+        <div class="swiper-page qr-page">
+            <qrcode class="qr-code"
+                    value="{{ qrCode }}"
+                    type="rect"></qrcode>
+        </div>
+    </swiper>
+
+    <div if="{{ hasTicket }}" class="custom-indicator">
+        <div class="dot" style="background-color: {{ currentIndex === 0 ? '#ffffff' : '#636366' }};"></div>
+        <div class="dot" style="background-color: {{ currentIndex === 1 ? '#ffffff' : '#636366' }};"></div>
+    </div>
+
+    <div elif="{{ !hasTicket }}" class="no-ticket">
+        <text class="no-ticket-title">{{ $t('strings.noBoardingPass') }}</text>
+        <text class="no-ticket-desc">{{ $t('strings.needCheckIn') }}</text>
+    </div>
+</div>

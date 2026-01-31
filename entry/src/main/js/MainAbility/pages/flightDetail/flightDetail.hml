@@ -1,0 +1,44 @@
+<div class="container">
+    <text class="header">{{ $t('strings.headerFlightDetail') }}</text>
+
+    <div class="info-card">
+        <div class="top-line">
+            <div class="top-left">
+                <text class="date-text">{{ formattedDate }}</text>
+                <text class="day-text">{{ dayName }}</text>
+            </div>
+
+            <div class="top-right">
+                <text class="date-text">{{ flightNumber }}</text>
+                <text class="day-text" style="color: {{ statusColor }};">{{ status }}</text>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="route-line">
+            <div class="route-item left">
+                <text class="city-code">{{ origin }}</text>
+                <text class="time">{{ departureTime }}</text>
+                <text class="time-actual">{{ departureTime }}</text>
+            </div>
+
+            <div class="route-mid">
+                <text class="arrow">{{ $t('strings.arrowRight2') }}</text>
+                <text class="gate-label">{{ $t('strings.gate') }}</text>
+                <text class="gate-number">{{ gate }}</text>
+            </div>
+
+            <div class="route-item">
+                <text class="city-code right">{{ destination }}</text>
+                <text class="time right">{{ arrivalTime }}</text>
+                <text class="time-actual right">{{ arrivalTime }}</text>
+            </div>
+        </div>
+    </div>
+
+    <input class="btn-boarding"
+           type="button"
+           value="{{ $t('strings.boardingBtn') }}"
+           onclick="goToBoardingPass"></input>
+</div>

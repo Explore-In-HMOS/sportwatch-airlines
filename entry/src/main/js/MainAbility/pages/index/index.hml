@@ -1,0 +1,16 @@
+<div class="container">
+    <image class="bg" src="common/images/fl_status.png"></image>
+
+    <div class="content">
+        <div class="avatar-wrapper">
+            <image class="avatar" src="common/images/fl_status_ellipse.png"></image>
+        </div>
+
+        <text class="title">{{ $t('strings.title') }} {{ title }}</text>
+        <text class="subtitle">{{ $t('strings.subtitle') }}</text>
+
+        <div class="btn" onclick="goFlightStatus">
+            <text class="btn-text">{{ $t('strings.viewAll') }}</text>
+        </div>
+    </div>
+</div>

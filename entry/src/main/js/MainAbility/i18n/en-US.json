@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "title": "Next Flight",
+    "subtitle": "My Trips",
+    "viewAll": "View All",
+    "headerFlight": "Flight Status",
+    "headerFlightDetail": "Flight Detail",
+    "headerBoardingPass": "Boarding Pass",
+    "arrowRight": "〉",
+    "arrowRight2": "→",
+    "gate": "Gate",
+    "boardingBtn": "View Boarding",
+    "seat": "Seat",
+    "boarding": "Boarding",
+    "noBoardingPass": "No Boarding Pass",
+    "needCheckIn": "Check-in is required to generate your boarding pass"
+  }
+}

@@ -1,0 +1,26 @@
+<div class="container">
+    <list class="flight-list" ref="listObj">
+        <list-item type="header" class="header-item">
+            <text class="header-title">{{ $t('strings.headerFlight') }}</text>
+        </list-item>
+
+        <list-item for="{{ flights }}" class="flight-card">
+            <div class="card-inner" onclick="goFlightDetail({{ $item.id }})">
+
+                <div class="status-row">
+                    <text class="flightNumber-text">{{ $item.flightNumber }}</text>
+                    <text class="small-text">{{ $item.displayDate }}</text>
+                </div>
+
+                <div class="route-row">
+                    <text class="city-text">{{ $item.origin }}</text>
+                    <text class="leftArrow-text">{{ $t('strings.arrowRight2') }}</text>
+                    <text class="city-text">{{ $item.destination }}</text>
+                    <text class="left-text">{{ $t('strings.arrowRight') }}</text>
+                </div>
+
+            </div>
+        </list-item>
+        <list-item type="footer" class="footer-spacer"></list-item>
+    </list>
+</div>

@@ -35,9 +35,9 @@ With its clean interface and smartwatch-optimized design, Flight Status Watch Ap
 
 # Technology
 ## Stack
-**Platform**: Huawei LiteOS (Lite Wearable)
+**Platform**: Huawei LiteOS (SportWatch)
 **Language**: Javascript
-**Framework**: Huawei Lite Wearable JS Framework
+**Framework**: Huawei SportWatch JS Framework
 **Tools**: DevEco Studio 6.0.0  
 **Libraries/Kits**:
 
@@ -102,5 +102,5 @@ With its clean interface and smartwatch-optimized design, Flight Status Watch Ap
 
 # License
 
-**Airlines Lite Wearable** is distributed under the terms of the **MIT License**
+**Airlines SportWatch** is distributed under the terms of the **MIT License**
 See the [LICENSE](LICENSE) for more information.
